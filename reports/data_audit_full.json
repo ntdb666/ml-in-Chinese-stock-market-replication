@@ -1,0 +1,161 @@
+{
+  "constituents": {
+    "n_snapshots": 24,
+    "per_date_counts": {
+      "2015-12-31": 500,
+      "2016-01-05": 500,
+      "2016-07-05": 500,
+      "2017-01-05": 500,
+      "2017-07-05": 500,
+      "2018-01-05": 500,
+      "2018-07-05": 500,
+      "2019-01-05": 500,
+      "2019-07-05": 500,
+      "2020-01-05": 500,
+      "2020-07-05": 500,
+      "2021-01-05": 500,
+      "2021-07-05": 500,
+      "2022-01-05": 500,
+      "2022-07-05": 500,
+      "2023-01-05": 500,
+      "2023-07-05": 500,
+      "2024-01-05": 500,
+      "2024-07-05": 500,
+      "2025-01-05": 500,
+      "2025-07-05": 500,
+      "2026-01-05": 500,
+      "2026-07-05": 500,
+      "2026-12-21": 500
+    },
+    "total_unique_codes": 1324
+  },
+  "kline": {
+    "n_rows": 3120871,
+    "n_codes_ok": 1324,
+    "n_codes_failed": 0,
+    "failed_codes": [],
+    "date_min": "2016-01-04",
+    "date_max": "2026-12-21",
+    "missing_rates": {
+      "open": 0.0,
+      "high": 0.0,
+      "low": 0.0,
+      "close": 0.0,
+      "preclose": 0.0,
+      "volume": 0.001187,
+      "amount": 0.001187,
+      "turn": 0.016535,
+      "peTTM": 0.0,
+      "pbMRQ": 0.0,
+      "psTTM": 0.0,
+      "isST": 0.0,
+      "tradestatus": 0.0
+    }
+  },
+  "adjust_factor": {
+    "n_rows": 21958,
+    "n_codes_with_div": 1324,
+    "back_adjust_check": {
+      "codes_checked": [
+        "sh.601607",
+        "sh.600633",
+        "sh.600655"
+      ],
+      "max_ret_diff": 0.15010498954935925,
+      "max_price_rel_diff": 2.9302028933360317e-16,
+      "passed": false,
+      "details": [
+        {
+          "code": "sh.601607",
+          "n_days": 2664,
+          "n_div_events": 45,
+          "max_ret_diff": 0.007815467069384074,
+          "mean_ret_diff": 2.9352072155010106e-06,
+          "max_price_rel_diff": 2.9302028933360317e-16
+        },
+        {
+          "code": "sh.600633",
+          "n_days": 2625,
+          "n_div_events": 106,
+          "max_ret_diff": 0.15010498954935925,
+          "mean_ret_diff": 5.720504796907388e-05,
+          "max_price_rel_diff": 2.6042401196645015e-16
+        },
+        {
+          "code": "sh.600655",
+          "n_days": 2443,
+          "n_div_events": 41,
+          "max_ret_diff": 0.08855978720720403,
+          "mean_ret_diff": 3.626709310128263e-05,
+          "max_price_rel_diff": 2.6645897510588873e-16
+        }
+      ]
+    }
+  },
+  "financials_em": {
+    "n_rows": 55493,
+    "n_codes": 1257,
+    "n_quarters": 47,
+    "roe_missing_rate": 0.015227,
+    "yoy_missing_rate": 0.022183,
+    "crosscheck_vs_baostock": {
+      "available": true,
+      "n_bs_rows": 471,
+      "n_matched_rows": 447,
+      "match_ratio": 0.9490445859872612,
+      "roe_spearman": 0.9775405947835669,
+      "roe_n": 443,
+      "roe_median_abs_diff": 0.0001719999999999916,
+      "yoy_pni_spearman": 0.9654479559419563,
+      "yoy_pni_n": 442,
+      "yoy_pni_median_abs_diff": 2.4999999999997247e-05,
+      "yoy_ni_spearman": 0.9526872724296575,
+      "yoy_ni_n": 440,
+      "yoy_ni_median_abs_diff": 0.02502238382550004
+    }
+  },
+  "benchmarks": {
+    "n_rows": 7992,
+    "codes": [
+      "sh.000001",
+      "sh.000300",
+      "sh.000905"
+    ],
+    "date_max": "2026-12-21"
+  },
+  "macro": {
+    "n_rows": 227,
+    "ym_min": "2008-01",
+    "ym_max": "2026-11"
+  },
+  "market_constraints_stats": {
+    "open_at_limit_up": 8574,
+    "open_at_limit_down": 5761,
+    "close_at_limit_up": 38988,
+    "close_at_limit_down": 17225,
+    "st_row_ratio": 0.02134,
+    "suspended_row_ratio": 0.016541,
+    "float_mve_missing_ratio": 0.001088
+  },
+  "industry_l1_distribution": {
+    "C": 766,
+    "I": 100,
+    "UNKNOWN": 66,
+    "J": 60,
+    "D": 50,
+    "F": 50,
+    "B": 45,
+    "G": 39,
+    "K": 36,
+    "E": 24,
+    "R": 23,
+    "L": 21,
+    "M": 12,
+    "N": 10,
+    "A": 9,
+    "Q": 6,
+    "H": 2,
+    "S": 2,
+    "P": 2
+  }
+}

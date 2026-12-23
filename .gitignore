@@ -1,0 +1,9 @@
+data/
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+*.egg-info/
+.ipynb_checkpoints/
+*.log
+.vscode/
